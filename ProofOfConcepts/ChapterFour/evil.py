@@ -1,6 +1,10 @@
 import lief, struct
 
-#indirizzi di partenza specifici
+#indirizzi di partenza generati dalla compilazione di c.cpp,
+#potrebbero cambiare a seconda della compilazione e del compilatore,
+#viene lasciata una versione già compilata con gli indirizzi verificati a mano
+#e riutilizzati qui sotto
+
 indirizzo_printf = 0x00401030
 indirizzo_main = 0x00401010
 indirizzo_salto = 0x0040127d
