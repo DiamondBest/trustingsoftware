@@ -1,3 +1,5 @@
+//codice sorgente in grado di generare prog.exe
+
 #include <cstdio>
 void stampaTutto();
 
