@@ -41,7 +41,8 @@ new_intera_sezione = binary.add_section(intera_sezione)
 new_intera_sezione_va = imagebase + new_intera_sezione.virtual_address
 
 helloworld_va = new_intera_sezione_va + msg_offset # calcolo l'indirizzo virtuale della stringa helloworld
-struct.pack_into("<I", attacker, posizione_push_iniziale + 1, helloworld_va) sostituisce il valore vuoto iniziale con il valore reale di helloworld
+struct.pack_into("<I", attacker, posizione_push_iniziale + 1, helloworld_va) 
+#sostituisce il valore vuoto iniziale con il valore reale di helloworld
 #68 00 00 00 00 -> #68 XX XX XX XX
 
 call_main_va = new_intera_sezione_va + posizione_main # calcolo l'indirizzo virtuale del main
